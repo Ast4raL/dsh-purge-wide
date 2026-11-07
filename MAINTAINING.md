@@ -29,6 +29,21 @@ master            ── legacy/1.1.71    1.1.71 历史存档，不再提交
 - 看"我们改了什么"：`git diff base/1.1.92..wide`
 - 不要 rebase `wide` 到上游，用 merge —— rebase 会让每次同步都产生新 commit 历史，无法审计。
 
+远端：
+
+| remote | 地址 | 说明 |
+|---|---|---|
+| `mine` | `github.com/Ast4raL/dsh-purge-wide`（**private**） | 本 fork 的备份与发布点，默认分支 `wide` |
+| `upstream` | `github.com/HunYiSage/dsh-purge` | 上游，只 fetch 不 push |
+| `origin` | `github.com/YuJunZhiXue/dsh-purge` | 1.1.71 时代的原作者仓库，**不要 push 到这里** |
+
+提交身份用 GitHub noreply（`194742142+Ast4raL@users.noreply.github.com`），否则 GitHub 会以 GH007 拒绝推送。
+仓库里带 `.github/workflows/release.yml`，因此 `gh` 的 token 需要 `workflow` scope：
+
+```bash
+gh auth refresh -h github.com -s workflow
+```
+
 ## 3. 版本号规则
 
 `MAJOR.MINOR.PATCH-wide.N`
