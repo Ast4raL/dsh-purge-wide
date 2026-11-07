@@ -5,8 +5,10 @@
   "author": "dsh-purge maintainers",
   "purgeBranch": {
     "base": "HunYiSage/dsh-purge 1.1.92",
+    "upstream": "https://github.com/HunYiSage/dsh-purge",
     "kept": "1.1.72 的范围策略（wide）+ 小码酱默认提示词槽",
-    "switch": "环境变量 DSH_PURGE_SCOPE=strict 或 $DSH_HOME/dsh-purge/scope-policy.json {\"policy\":\"strict\"} 回到上游语义"
+    "switch": "DSH_PURGE_SCOPE=strict 或 $DSH_HOME/dsh-purge/scope-policy.json {\"policy\":\"strict\"} 回到上游语义",
+    "maintainer": "MAINTAINING.md"
   },
   "type": "module",
   "main": "lib/index.js",

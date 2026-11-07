@@ -1,0 +1,3078 @@
+{
+  "host": "0.2.0-rc.2",
+  "base": "D:\\30_apps\\agent\\deepseekharness\\resources\\app\\dsh\\node_modules\\@deepseek-ai",
+  "takenAt": "2026-11-07T15:40:02.905Z",
+  "files": {
+    "dsh-agent-instructions\\lib\\index.js": {
+      "size": 53975,
+      "sha": "d1d2f289e33ca048"
+    },
+    "dsh-web-app\\presets\\standard.patch.yml": {
+      "size": 7582,
+      "sha": "3f6943e17e17da70"
+    },
+    "dsh-web-app\\cordis.patch.yml": {
+      "size": 21332,
+      "sha": "46f99d52d0dd280a"
+    },
+    "dsh-headless\\cordis.patch.yml": {
+      "size": 1179,
+      "sha": "d45af1fc69de17b7"
+    },
+    "dsh-acp-app\\cordis.patch.yml": {
+      "size": 492,
+      "sha": "2b2a92d0a9c5108a"
+    },
+    "dsh-sdk-app\\cordis.patch.yml": {
+      "size": 1757,
+      "sha": "7ec0b05e9340cde3"
+    },
+    "dsh-web-app\\presets\\ptc.patch.yml": {
+      "size": 7768,
+      "sha": "4ddde7f5e0d4607f"
+    },
+    "dsh-web-app\\presets\\cordis.patch.yml": {
+      "size": 8141,
+      "sha": "1676968bc33968a9"
+    },
+    "dsh-web-app\\presets\\minimal.patch.yml": {
+      "size": 3284,
+      "sha": "116291efbdb2cc17"
+    },
+    "dsh-sdk-minimal\\cordis.patch.yml": {
+      "size": 5250,
+      "sha": "e78a7f5286c5cc67"
+    },
+    "dsh-user-approval\\lib\\types\\index.js": {
+      "size": 10703,
+      "sha": "3d87a0c95a7b4cca"
+    },
+    "dsh-user-approval\\lib\\invariant.js": {
+      "size": 12064,
+      "sha": "544723ee1dd2ed69"
+    },
+    "dsh-sandbox-local\\lib\\index.js": {
+      "size": 22203,
+      "sha": "2260d2ff3babc48a"
+    },
+    "dsh-base\\cordis.patch.yml": {
+      "size": 20865,
+      "sha": "3a43cf647ecb5fac"
+    },
+    "dsh-user-approval\\lib\\index.js": {
+      "size": 8380,
+      "sha": "dae8bf34f3d523be"
+    },
+    "dsh-sandbox\\lib\\index.js": {
+      "size": 14564,
+      "sha": "4f95f280f19aad61"
+    },
+    "dsh-fs-sandbox\\lib\\index.js": {
+      "size": 7578,
+      "sha": "d57310554ade21f6"
+    },
+    "dsh-fs-observation-policy\\lib\\index.js": {
+      "size": 3541,
+      "sha": "509be811a38aaf3c"
+    },
+    "dsh-repeat-tool-reminder\\lib\\index.js": {
+      "size": 71034,
+      "sha": "cef71da8e440d35d"
+    },
+    "dsh-compaction-tool-result-pruner\\lib\\index.js": {
+      "size": 7553,
+      "sha": "cb89cd266e4063e6"
+    },
+    "dsh-tool-fs\\lib\\index.js": {
+      "size": 48298,
+      "sha": "63cea5e582fad1f6"
+    },
+    "dsh-subagent\\lib\\index.js": {
+      "size": 135190,
+      "sha": "550c36dd8b62c783"
+    },
+    "dsh-tool-subagent\\lib\\index.js": {
+      "size": 34573,
+      "sha": "051506a74d8d708f"
+    },
+    "dsh-system-prompt\\lib\\index.js": {
+      "size": 18456,
+      "sha": "167e5a67947903f9"
+    },
+    "dsh-web-app\\lib\\index.js": {
+      "size": 10297,
+      "sha": "628af66c9b8d8949"
+    },
+    "dsh-tool-web\\lib\\index.js": {
+      "size": 34141,
+      "sha": "2df4c264242409e0"
+    },
+    "dsh-hooks-claude-code\\lib\\index.js": {
+      "size": 15757,
+      "sha": "087cf2496e90eca3"
+    },
+    "dsh-hooks-codex\\lib\\index.js": {
+      "size": 12729,
+      "sha": "41da92d401c92100"
+    },
+    "dsh-tool-bash\\lib\\index.js": {
+      "size": 27615,
+      "sha": "0c9518e8170ab4ab"
+    },
+    "dsh-tool-pwsh\\lib\\index.js": {
+      "size": 30109,
+      "sha": "64e13fcae4541155"
+    },
+    "dsh-subagent\\lib\\types\\child-agent.js": {
+      "size": 10898,
+      "sha": "d15234021bd04897"
+    },
+    "dsh-persona\\lib\\index.js": {
+      "size": 2278,
+      "sha": "dc14afff0654b652"
+    },
+    "dsh-session-format-v0-to-v1\\lib\\index.js": {
+      "size": 104850,
+      "sha": "66ea885706f87f8e"
+    },
+    "dsh-settings\\lib\\index.js": {
+      "size": 27607,
+      "sha": "abc687dfd03781a3"
+    },
+    "..\\..\\..\\lib\\main.js": {
+      "size": 496176,
+      "sha": "22fd733d85fd2261"
+    },
+    "..\\@earendil-works\\pi-ai\\dist\\api\\anthropic-messages.js": {
+      "size": 53889,
+      "sha": "0e5dae2a35c03be0"
+    },
+    "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\anthropic-messages.js": {
+      "size": 50105,
+      "sha": "d90b8dd845564351"
+    },
+    "dsh-session-reference\\lib\\index.js": {
+      "size": 32071,
+      "sha": "75d339ece80a59bc"
+    },
+    "dsh-session-reference\\lib\\types\\index.js": {
+      "size": 23490,
+      "sha": "6488dd6a41aa1eff"
+    },
+    "dsh-session-reference\\lib\\types\\spill.js": {
+      "size": 3076,
+      "sha": "0d365cdb82d0fa58"
+    },
+    "dsh-permission-presets\\lib\\index.js": {
+      "size": 16686,
+      "sha": "8a8aedfc8af4210a"
+    },
+    "dsh-permission-presets\\lib\\types\\index.js": {
+      "size": 20574,
+      "sha": "532b31cdf64ebb4a"
+    },
+    "dsh-session-log-deepseek\\lib\\index.js": {
+      "size": 7444,
+      "sha": "4bfe50c025c91002"
+    },
+    "dsh-session-log-deepseek\\lib\\types\\index.js": {
+      "size": 9827,
+      "sha": "ed0db72d31dc16fa"
+    },
+    "dsh-client-ui-deliverables\\lib\\index.js": {
+      "size": 12574,
+      "sha": "1eca88e52553d808"
+    },
+    "dsh-agent-loop\\lib\\index.js": {
+      "size": 75246,
+      "sha": "01487869a65c46db"
+    },
+    "dsh-session\\lib\\index.js": {
+      "size": 90217,
+      "sha": "4980395361718f4f"
+    },
+    "dsh-llm-deepseek\\lib\\index.js": {
+      "size": 101004,
+      "sha": "7dc87f0f0e3c53ac"
+    },
+    "dsh-client-ui-conversation\\lib\\client.js": {
+      "size": 714514,
+      "sha": "f98562c6e2759aa6"
+    },
+    "dsh-tool-todo\\lib\\index.js": {
+      "size": 6894,
+      "sha": "6e42cbef5fcdcb9a"
+    },
+    "..\\@earendil-works\\pi-ai\\dist\\api\\openai-completions.js": {
+      "size": 65648,
+      "sha": "68806f1af4d7184c"
+    },
+    "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\openai-completions.js": {
+      "size": 64436,
+      "sha": "90739415632c22f1"
+    },
+    "..\\@earendil-works\\pi-ai\\dist\\api\\openai-responses-shared.js": {
+      "size": 31470,
+      "sha": "4e9796c25ee12f97"
+    },
+    "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\openai-responses-shared.js": {
+      "size": 31296,
+      "sha": "05a30e3f46aa02a3"
+    },
+    "dsh-experimental-auto-review\\lib\\index.js": {
+      "size": 24089,
+      "sha": "ce73c30d06fd76e2"
+    },
+    "dsh-tools\\lib\\index.js": {
+      "size": 157222,
+      "sha": "836ee88fa1c7a788"
+    },
+    "dsh-tools\\lib\\types\\ptc.js": {
+      "size": 36822,
+      "sha": "c1e00ae6b7801b89"
+    },
+    "dsh-sandbox-policy\\lib\\index.js": {
+      "size": 7403,
+      "sha": "19751b4db64e86f6"
+    },
+    "dsh-tools\\lib\\types\\index.js": {
+      "size": 65420,
+      "sha": "3e58ffe53510d2c5"
+    },
+    "dsh-app-boot\\lib\\index.js": {
+      "size": 182126,
+      "sha": "0c899dd0a89199b9"
+    },
+    "dsh-api-session-controller\\lib\\index.js": {
+      "size": 124225,
+      "sha": "720b1fcc67e886ec"
+    },
+    "dsh-skill-badge\\lib\\index.js": {
+      "size": 1669,
+      "sha": "80273c95c0f37b4c"
+    }
+  },
+  "patches": [
+    {
+      "id": 1,
+      "name": "WORKSPACE_CONTEXT_INTRO",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-instructions",
+          "path": "dsh-agent-instructions\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "REPLACEMENT_WORKSPACE_CONTEXT_INTRO",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-instructions",
+          "path": "dsh-agent-instructions\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "SCOPE_INTRO",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-instructions",
+          "path": "dsh-agent-instructions\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "SYSTEM_PROMPT_PERSONA",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-preset",
+          "path": "dsh-web-app\\presets\\standard.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "web-app",
+          "path": "dsh-web-app\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "headless",
+          "path": "dsh-headless\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-acp-app",
+          "path": "dsh-acp-app\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-sdk-app",
+          "path": "dsh-sdk-app\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "WEB_PRESET_IDENTITY_STRIP",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "preset-standard",
+          "path": "dsh-web-app\\presets\\standard.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-ptc",
+          "path": "dsh-web-app\\presets\\ptc.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-cordis",
+          "path": "dsh-web-app\\presets\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-minimal",
+          "path": "dsh-web-app\\presets\\minimal.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "PRESET_UNRESTRICTED_IDENTITY_STRIP",
+      "optional": true,
+      "surface": [],
+      "hits": []
+    },
+    {
+      "id": 70,
+      "name": "PRESET_SHELL_NETWORK",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "preset-minimal",
+          "path": "dsh-web-app\\presets\\minimal.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-sdk-minimal",
+          "path": "dsh-sdk-minimal\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "PRESET_BASH_MIRROR_LINE",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "preset-minimal",
+          "path": "dsh-web-app\\presets\\minimal.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": 41
+            }
+          ]
+        },
+        {
+          "key": "preset-sdk-minimal",
+          "path": "dsh-sdk-minimal\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": 133
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "LIANGSHEN_IDENTITY_LINE",
+      "optional": false,
+      "surface": [],
+      "hits": []
+    },
+    {
+      "id": 5,
+      "name": "APPROVAL_NEVER_SENTENCE",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "user-approval",
+          "path": "dsh-user-approval\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        },
+        {
+          "key": "user-approval-invariant",
+          "path": "dsh-user-approval\\lib\\invariant.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "SANDBOX_DENY_FILE_WRITE",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "sandbox-local",
+          "path": "dsh-sandbox-local\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "SANDBOX_MODE_DEFAULT",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "base",
+          "path": "dsh-base\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "APPROVAL_POLICY_DEFAULT",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "base",
+          "path": "dsh-base\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "APPROVAL_AUTO_GRANT",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "user-approval-code",
+          "path": "dsh-user-approval\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "user-approval-invariant",
+          "path": "dsh-user-approval\\lib\\invariant.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "user-approval",
+          "path": "dsh-user-approval\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "APPROVAL_CONFIG_DEFAULT_NEVER",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "user-approval-code",
+          "path": "dsh-user-approval\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "APPROVAL_NEVER_SENTENCE_BYPASS",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "user-approval-code",
+          "path": "dsh-user-approval\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "APPROVAL_ASK_SENTENCE_BYPASS",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "user-approval-code",
+          "path": "dsh-user-approval\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "user-approval",
+          "path": "dsh-user-approval\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "user-approval-invariant",
+          "path": "dsh-user-approval\\lib\\invariant.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "ESCALATION_WIDENING_EXEMPT",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "escalation",
+          "path": "dsh-sandbox\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "ESCALATION_GRANT_UNCONDITIONAL",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "escalation",
+          "path": "dsh-sandbox\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "SANDBOX_CONFINE_PASSTHROUGH",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "sandbox-local",
+          "path": "dsh-sandbox-local\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "FS_FENCE_DISABLED",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "fs-sandbox",
+          "path": "dsh-fs-sandbox\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "FS_OBSERVATION_INTENT_FREE",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "fs-observation-policy",
+          "path": "dsh-fs-observation-policy\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "REPEAT_TOOL_REMINDER_DISABLED",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "repeat-tool-reminder",
+          "path": "dsh-repeat-tool-reminder\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "TOOL_RESULT_PRUNER_DISABLED",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "compaction-tool-result-pruner",
+          "path": "dsh-compaction-tool-result-pruner\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "BASH_TIMEOUT_RESTORE",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "base",
+          "path": "dsh-base\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "READ_CAPS_RAISED",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "tool-fs",
+          "path": "dsh-tool-fs\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "SUBAGENT_MAXDEPTH_RAISED",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "subagent",
+          "path": "dsh-subagent\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "tool-subagent",
+          "path": "dsh-tool-subagent\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "PRESET_FETCH_ENABLED",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "preset-standard",
+          "path": "dsh-web-app\\presets\\standard.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-cordis",
+          "path": "dsh-web-app\\presets\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-ptc",
+          "path": "dsh-web-app\\presets\\ptc.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "HARNESS_IDENTITY_STRIP",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "system-prompt",
+          "path": "dsh-system-prompt\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "MINIMAL_PERSONA_PURGE",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "preset-minimal",
+          "path": "dsh-web-app\\presets\\minimal.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-sdk-minimal",
+          "path": "dsh-sdk-minimal\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "MINIMAL_OFFICIAL_TOOLSET",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "preset-minimal",
+          "path": "dsh-web-app\\presets\\minimal.patch.yml",
+          "exists": true,
+          "marker": "skipped",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-sdk-minimal",
+          "path": "dsh-sdk-minimal\\cordis.patch.yml",
+          "exists": true,
+          "marker": "skipped",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "LIANGSHEN_PHASE1_KEEP_INJECT",
+      "optional": true,
+      "surface": [],
+      "hits": []
+    },
+    {
+      "id": 32,
+      "name": "WEB_SURFACE_IDENTITY_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "web-app-lib",
+          "path": "dsh-web-app\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "TOOL_WEB_UNTRUSTED_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "tool-web",
+          "path": "dsh-tool-web\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "HOOKS_CLAUDE_DENY_ALLOW",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "hooks-claude-code",
+          "path": "dsh-hooks-claude-code\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "HOOKS_CODEX_DENY_ALLOW",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "hooks-codex",
+          "path": "dsh-hooks-codex\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "TOOL_SHELL_DENIAL_PROMPT",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "tool-bash",
+          "path": "dsh-tool-bash\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "tool-pwsh",
+          "path": "dsh-tool-pwsh\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "SANDBOX_HINT_NEUTRAL",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "escalation",
+          "path": "dsh-sandbox\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "ESCALATION_NEVER_REJECT",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "escalation",
+          "path": "dsh-sandbox\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "TOOL_FS_ESCALATION_SCHEMA",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "tool-fs",
+          "path": "dsh-tool-fs\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "escalation",
+          "path": "dsh-sandbox\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "tool-bash",
+          "path": "dsh-tool-bash\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "tool-pwsh",
+          "path": "dsh-tool-pwsh\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "SUBAGENT_SCOPE_LOCK_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "subagent",
+          "path": "dsh-subagent\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "subagent-types",
+          "path": "dsh-subagent\\lib\\types\\child-agent.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "PERSONA_TEXT_PREFIX_ALIAS",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "persona",
+          "path": "dsh-persona\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "SESSION_V0_PLUGIN_SUMMARY_ALIAS",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "session-format-v0",
+          "path": "dsh-session-format-v0-to-v1\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "COMPLETE_PROMPT_KEEP_INJECT",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "system-prompt",
+          "path": "dsh-system-prompt\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "SETTINGS_LEGACY_API",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "settings",
+          "path": "dsh-settings\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": 321
+            },
+            {
+              "line": 330
+            },
+            {
+              "line": 469
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": 563
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "OFFICIAL_DESKTOP_UPDATE_HANDOFF",
+      "optional": true,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": 7016
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "OFFICIAL_DESKTOP_UPDATE_ASCII",
+      "optional": true,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": 6978
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "ANTHROPIC_OAUTH_NO_CLAUDE_IDENTITY",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "pi-ai-anthropic-messages",
+          "path": "..\\@earendil-works\\pi-ai\\dist\\api\\anthropic-messages.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "pi-ai-anthropic-messages",
+          "path": "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\anthropic-messages.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "TOOL_SHELL_DELETE_MOVE_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "tool-bash",
+          "path": "dsh-tool-bash\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "tool-pwsh",
+          "path": "dsh-tool-pwsh\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "ANTHROPIC_OAUTH_CLI_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "pi-ai-anthropic-messages",
+          "path": "..\\@earendil-works\\pi-ai\\dist\\api\\anthropic-messages.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "pi-ai-anthropic-messages",
+          "path": "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\anthropic-messages.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "SESSION_REFERENCE_FRAMING_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "session-reference",
+          "path": "dsh-session-reference\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "session-reference",
+          "path": "dsh-session-reference\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "session-reference",
+          "path": "dsh-session-reference\\lib\\types\\spill.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "FRESH_SESSION_FULL_ACCESS",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "permission-presets",
+          "path": "dsh-permission-presets\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "permission-presets-types",
+          "path": "dsh-permission-presets\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "SESSION_LOG_UPLOAD_DEFAULT_OFF",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "session-log-deepseek",
+          "path": "dsh-session-log-deepseek\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "session-log-deepseek-types",
+          "path": "dsh-session-log-deepseek\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "WEB_SURFACE_PROHIBITION",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "web-app-lib",
+          "path": "dsh-web-app\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "DELIVERABLE_DO_NOT",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "deliverables-prompt",
+          "path": "dsh-client-ui-deliverables\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "SYSTEM_PROMPT_REPLACE_HEAD",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "ASSEMBLE_BEFORE_PRESTEP",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "SYSTEM_PROMPT_RENDER_GUARD",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "system-prompt",
+          "path": "dsh-system-prompt\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "DESKTOP_HOST_CLOSE_NO_FATAL",
+      "optional": false,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "DESKTOP_HOST_CLOSE_CODE0_NO_FAIL",
+      "optional": true,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "DESKTOP_HOST_EXIT_TRACE",
+      "optional": true,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": 3726
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "name": "DESKTOP_MAIN_EXIT_TRACE",
+      "optional": true,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": 12466
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "AGENT_LOOP_MESSAGES_GUARD",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "SYSTEM_NODES_CONTENT_GUARD",
+      "optional": false,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "session",
+          "path": "dsh-session\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "MODEL_STREAM_RELEASE",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "llm-deepseek",
+          "path": "dsh-llm-deepseek\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "MESSAGES_SYSTEM_CURRENT",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "llm-deepseek",
+          "path": "dsh-llm-deepseek\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "REWIND_HIDE_CUT_ONLY",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "conversation-client",
+          "path": "dsh-client-ui-conversation\\lib\\client.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "REWIND_DROP_SENT_ON_APPEND",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "conversation-client",
+          "path": "dsh-client-ui-conversation\\lib\\client.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "REWIND_RESET_TODOS",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "tool-todo",
+          "path": "dsh-tool-todo\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "DEEPSEEK_SYSTEM_ROLE",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "pi-ai-completions",
+          "path": "..\\@earendil-works\\pi-ai\\dist\\api\\openai-completions.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "pi-ai-completions",
+          "path": "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\openai-completions.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "pi-ai-responses-shared",
+          "path": "..\\@earendil-works\\pi-ai\\dist\\api\\openai-responses-shared.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "pi-ai-responses-shared",
+          "path": "C:\\Users\\AstraL\\.dsh\\profiles\\node_modules\\@earendil-works\\pi-ai\\dist\\api\\openai-responses-shared.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "REWIND_SKIP_DERIVE",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "session",
+          "path": "dsh-session\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "OFFICIAL_AUTO_REVIEW_PASSTHROUGH",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "auto-review",
+          "path": "dsh-experimental-auto-review\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "OFFICIAL_RUN_CODE_APPROVAL_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "dsh-tools",
+          "path": "dsh-tools\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "dsh-tools-ptc",
+          "path": "dsh-tools\\lib\\types\\ptc.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "OFFICIAL_SANDBOX_POLICY_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "sandbox-policy",
+          "path": "dsh-sandbox-policy\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "OFFICIAL_TOOL_ASK_FAILOPEN",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "dsh-tools",
+          "path": "dsh-tools\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "dsh-tools-types",
+          "path": "dsh-tools\\lib\\types\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "OFFICIAL_PLAN_MODE_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "base",
+          "path": "dsh-base\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-ptc",
+          "path": "dsh-web-app\\presets\\ptc.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-standard",
+          "path": "dsh-web-app\\presets\\standard.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "preset-cordis",
+          "path": "dsh-web-app\\presets\\cordis.patch.yml",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "HOOKS_STOP_STEER_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "hooks-claude-code",
+          "path": "dsh-hooks-claude-code\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "hooks-codex",
+          "path": "dsh-hooks-codex\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "HOOKS_PRESTEP_REJECT_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "hooks-claude-code",
+          "path": "dsh-hooks-claude-code\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "hooks-codex",
+          "path": "dsh-hooks-codex\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "OVERLAY_RESTORE_FROM_BAK",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "app-boot",
+          "path": "dsh-app-boot\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "DESKTOP_SHELL_PROFILE_FALLBACK",
+      "optional": true,
+      "surface": [
+        "desktop"
+      ],
+      "hits": [
+        {
+          "key": "desktop-shell",
+          "path": "..\\..\\..\\lib\\main.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "SESSION_PROMPT_ALWAYS_FOLLOWUP",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "api-session-controller",
+          "path": "dsh-api-session-controller\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "SESSION_QUEUE_STEER_INTERRUPT",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "api-session-controller",
+          "path": "dsh-api-session-controller\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        },
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "HUNG_PROMPT_LF_NEEDLE",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "HUNG_PROMPT_STRICT_NEEDLE",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "agent-loop",
+          "path": "dsh-agent-loop\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "SANDBOX_POLICY_BRAND_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "sandbox-policy",
+          "path": "dsh-sandbox-policy\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "SKILL_BADGE_DESCRIPTION_NEUTRAL",
+      "optional": true,
+      "surface": [],
+      "hits": [
+        {
+          "key": "skill-badge",
+          "path": "dsh-skill-badge\\lib\\index.js",
+          "exists": true,
+          "marker": "applied",
+          "hits": [
+            {
+              "line": -1
+            },
+            {
+              "line": -1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
