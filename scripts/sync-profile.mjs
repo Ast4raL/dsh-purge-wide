@@ -21,6 +21,20 @@ const home = process.env.DSH_HOME || path.join(os.homedir(), ".dsh");
 const profilesDir = path.join(home, "profiles");
 const only = process.argv[2] || "";
 
+/**
+ * 同一份包名 dsh-purge 现在有两条线：wide（本仓库）与 tui（dsh-purge-tui）。
+ * 本仓库只同步"依赖指向本仓库"的 profile，绝不能把 TUI 线覆盖成 wide 版。
+ */
+function belongsToThisLine(profileDir) {
+  try {
+    const pkg = JSON.parse(fs.readFileSync(path.join(profileDir, "package.json"), "utf8"));
+    const spec = String(pkg?.dependencies?.["dsh-purge"] || pkg?.devDependencies?.["dsh-purge"] || "");
+    return !spec.toLowerCase().includes("dsh-purge-tui");
+  } catch {
+    return false;
+  }
+}
+
 function installedProfiles() {
   let names = [];
   try {
@@ -32,7 +46,9 @@ function installedProfiles() {
   for (const name of names) {
     if (only && name !== only) continue;
     const target = path.join(profilesDir, name, "node_modules", "dsh-purge");
-    if (fs.existsSync(path.join(target, "package.json"))) hits.push({ name, target });
+    if (!fs.existsSync(path.join(target, "package.json"))) continue;
+    if (!belongsToThisLine(path.join(profilesDir, name))) continue;
+    hits.push({ name, target });
   }
   return hits;
 }
