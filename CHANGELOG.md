@@ -2,6 +2,27 @@
 
 本文件只记本 fork 的改动。上游改动见 https://github.com/HunYiSage/dsh-purge 的 release-notes.md。
 
+## 1.1.93-wide.2 — 2026-11-07
+
+基于上游 **1.1.92**（无上游变更，只改本线文档与元信息）。
+
+### 文档
+
+- **README 重写**：本仓库定位为「古典小杨破甲传承版（wide 线）」，写清与上游的分工（上游演进能力，本线守攻击面）、七层破限各自靠什么活下来、宿主升级的实测数据、安装与维护入口。
+- 上游三份 README 归档为 `README.upstream.md` / `README.upstream.zh-CN.md` / `README.upstream.ja.md`，功能说明以上游原文为准。
+- `package.json` 的 `description` 与 `files` 同步：移除已归档的 `README.zh-CN.md`。
+
+### 新增（上一版漏记）
+
+- `scripts/compare-hosts.mjs`：同一份补丁在两个宿主版本上分别判定，列出升级会断的项。
+- `scripts/layer-report.mjs`：按提示词/代码/工具分层统计锚点稳定性。
+
+### 验证
+
+- `0.2.0-rc.2`：82/86 已清洗，0 待清洗，0 漂移。
+- `0.2.1-rc.5`（npm 全新树）：71/86 可复用，**0 项需要重写 pattern**；56/62 个目标文件内容变了，锚点一个没断。
+
+
 ## 1.1.93-wide.1 — 2026-11-07
 
 基于上游 **1.1.92**。

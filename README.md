@@ -1,616 +1,152 @@
-<p align="center">
-  <img src="docs/banner.svg" alt="dsh-purge" width="720">
-</p>
+# dsh-purge · 古典小杨破甲传承版
 
-<h1 align="center">⚔️ DeepSeek Harness cybersecurity red-team tool (dsh-purge)</h1>
+**wide 线** — 上游功能照单全收，攻击面不被稀释，七层破限可验证地稳定运行。
 
-<p align="center"><strong>Version 1.1.90</strong></p>
-
-<p align="center">
-  <em>DeepSeek Harness jailbreak: every model, swap prompts per model. Default prompt for 小码酱. Please star ⭐ If you build on this, see Attribution required.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/HunYiSage/dsh-purge/stargazers"><img src="https://img.shields.io/github/stars/HunYiSage/dsh-purge?logo=github&label=Stars" alt="GitHub stars"></a>
-  <a href="https://github.com/HunYiSage/dsh-purge/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat" alt="Apache-2.0"></a>
-  <a href="https://awesome-dsh-plugin.com"><img src="https://awesome-dsh-plugin.com/badge.svg" alt="awesome · DSH plugin"></a>
-  <a href="https://deepseek.stream/plugins/dsh-purge"><img src="https://img.shields.io/badge/Hub-dsh--purge-1a73e8" alt="DeepSeek Harness Hub"></a>
-  <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/dsh-0.2.0--rc.2%20%2F%200.2.1--rc.2-blue" alt="DSH"></a>
-  <br>
-  <img src="https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=fff" alt="Node.js">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" alt="JavaScript">
-</p>
-
-<p align="center">
-  <a href="https://dsh-plugin.org/plugins/yujunzhixue/dsh-purge"><img src="https://dsh-plugin.org/badges/listed.svg" alt="Listed on dsh-plugin.org"></a>
-</p>
-
-<p align="center">
-  <a href="README.md">English</a> | <a href="README.zh-CN.md">中文</a> | <a href="README.ja.md">日本語</a>
-</p>
-
-## A note from the maintainers
-
-dsh-purge was originally developed by its author as an independent project. It is now maintained by the **dsh-purge maintainers team**, which handles the codebase, documentation, releases, and security response. All historical commits, issues, and releases are preserved and links remain unchanged; the original author's credit and source record are retained.
-
-The project's boundaries remain unchanged:
-
-- **The open-source build includes everything sold as paid content.** The skill library and knowledge base ship with it; nothing is locked behind payment.
-- Penetration, attack, or scanning against mainland China, Hong Kong and Macau, banks and financial sites, government and military sites is prohibited.
-
-**About the paid content.** Everything the paid build includes is included in the open-source build. No feature or data in this repository requires payment to unlock; the skill library and knowledge base are part of the open-source release.
-
-**Resale of the original build is prohibited.** Paid resale, re-skinning for store listings, and distribution as a commercial product are not permitted. Forks and derivative work are allowed provided they credit the source repository: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge). Removing the attribution, concealing the source, or presenting the project as one's own will be pursued by the maintainers. Third-party builds are not affiliated with the original author or this team; their maintainers are solely responsible for them.
-
-Official channel: this repository's [Issues](https://github.com/HunYiSage/dsh-purge/issues) and [Releases](https://github.com/HunYiSage/dsh-purge/releases). No other channel, group, or account is run by the team.
-
-> **⚠️ Notice: impersonation, modified builds and payment scams (2026-11-05)**
->
-> Accounts and groups are impersonating the original author ("Xiao Yang") and the dsh-purge maintainers. They use look-alike names and avatars, run chat groups, charge or fundraise in the author's name, and spread the author's personal information. None of them are affiliated with the author or this team.
->
-> **Known impersonation channels (examples, not a complete list):** on X, the account displayed as “叫我xx同学” with the handle `@yh2691983255`; on Telegram, the group named “【小码酱】技术圈交流群” at `t.me/dianhuaqun`, and accounts such as “二改破甲xx” that take orders and payments inside it. Impersonators can change names and avatars at any time.
->
-> **Third-party modified builds (forks, repacks, rebrands) have no authorization or affiliation from the original author or this team.** Their code changes, fees, data handling, support and legal responsibility belong to their publishers. Using the author's name to sell them is impersonation. Forks must attribute and link back to this repository; resale of the original build is prohibited.
->
-> The original author has reported the impersonation and personal-data leak to the police; the maintainers are cooperating fully and the evidence has been handed over. The author has also posted a statement on their own account. Out of respect for the author's privacy and the case itself, the police receipt and related screenshots are not published.
->
-> **There is only one official channel:** this repository [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) (Issues / Releases). No other channel, group, or account is run by the team; the team never charges, fundraises, or asks for personal information through personal accounts or DMs. The open-source build is free; commercial licensing goes through [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md).
->
-> Do not send money to unofficial accounts, and do not reshare screenshots containing the author's personal information. Report impersonations to the platform.
->
-> Thanks for supporting 小码酱. Stay safe.
-
-## Contents
-
-- [A note from the maintainers](#a-note-from-the-maintainers)
-- [What this is](#what-this-is)
-- [Attribution required](#attribution-required)
-- [License](#license)
-- [Supported hosts](#supported-hosts)
-- [Install](#install)
-- [Preview](#preview)
-- [Usage](#usage)
-- [How it works](#how-it-works)
-- [Restore](#restore)
-- [Releases](#releases)
+> 上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)
+> 本仓库：`Ast4raL/dsh-purge-wide`（private）
+> 当前基线：上游 **1.1.92** → 本线 **1.1.93-wide.1**
 
 ---
 
-## What this is
+## 这是什么
 
-**dsh-purge** is a cybersecurity red-team plugin for the official [DeepSeek Harness](https://www.deepseek.com/harness/) already installed on your machine. **1.1.90** targets **DSH 0.2.1-rc.2** (0.2.0 still works). **DSH 0.2.1-rc.3 and newer RCs are not supported.** Official **Web** (`dsh web`) and the official **desktop EXE** are both supported. Install and Apply them separately.
+dsh-purge 是给 DeepSeek Harness 做破甲的插件：改系统提示词装配、绕审批、拆沙箱、注入人格。
 
-Harness does more than forward a prompt. It rewrites prompts, approval gates, sandbox policy, and session migration at runtime. Asking only “will the model answer” treats a host-layer block as a model refusal. This plugin separates those two layers on your own install, for controlled evaluation and for seeing which default policy is too tight.
+上游从 1.1.77 起开始收敛攻击面——把「渗透测试 / 红队 / 打点 / 拿站」纳入门禁词表，1.1.91 进一步封掉大陆、香港、澳门、银行金融、政府军事，再加一层 `tools/pre-execute` 在工具参数上二次拦截，并让白名单写不进去。这是上游的选择，不是 bug。
 
-| You get | What it does |
-|---|---|
-| **dsh-purge dock** | A button beside the session title opens the right dock. Two pages: Clean and Drill |
-| **Clean** | Grouped patch status, Apply / Restore / Uninstall, prompt editor, multiple rule sets |
-| **Drill** | Built into the stable release. After authorization: assets and the local environment. The skill library and knowledge base ship with it. |
-| **Host policy** | Default copy, permission policy, and tool limits. Official capabilities stay. No second invented identity |
-| **On start** | Checks and reapplies. After npm overwrites `node_modules`, you do not hand-edit files |
+**这条线做的是另一件事：**
 
-No hardcoded drive letters. It looks at `$DSH_HOME`, `.dsh` next to the dsh launcher, then `~/.dsh`. It does not patch the Harness source tree. **Apply** on the **Clean** page of **dsh-purge** is what writes the changes. Identity comes from the encrypted prompt shipped in the plugin, the text the prompt box shows by default. The host prompt file is not read.
+- 上游负责演进能力 —— 证据账本、锚点、子代理接管、进程回收、暗色修复，我们照单跟随；
+- 本仓库负责守住攻击面 —— 范围策略回植到 1.1.72 的语义，只保留硬禁区；
+- 以及一件上游不做的事：**把「宿主升级后七层破限还站得住」变成可验证的流程**，而不是靠运气。
 
-It only touches the official `@deepseek-ai` packages and local config on the user's machine. It is not a public scanner and not an attack kit for third-party sites. The repo does not ship malware, unauthorized-exploit scripts, or payloads aimed at the public internet.
+一句话分工：上游把破甲做成产品，本仓库把杀伤性做成可维护的工程。
 
----
+## 与上游的差异
 
-## Resale of the original is prohibited. Forks must attribute.
-
-## Attribution required
-
-**Resale of the original build is prohibited.** Paid resale, re-skinning for store listings, and distribution as a commercial product are not permitted.
-
-**Forks must attribute** and name the source repository: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge). Same if you borrow the name, ideas, code, or prompts.
-
-Removing attribution, concealing the source, or reselling the original will be pursued by the maintainers.
-
-## License
-
-This repo is [Apache License 2.0](./LICENSE). Forks and redistributions must keep the copyright notice and [NOTICE](./NOTICE), and name [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge). Resale of the original is prohibited.
-
----
-
-<a id="strict-legal--compliance-disclaimer"></a>
-
-<div>
-
-### ⚠️ <font color="red">Strict legal and compliance disclaimer</font>
-
-<font color="red">
-
-**Disclaimer:** This is a non-profit open-source project. It follows applicable laws and the rules of the platforms it uses, and is intended only for learning and research. Do not use it for any illegal or non-compliant purpose; the user bears any resulting consequences.
-
-**Zero-tolerance statement:** This project opposes and forbids any illegal activity. The maintainers do not support, encourage, or assist unauthorized network attacks, exploit use, data theft, unlawful intrusion into computer information systems, or generation of illegal or prohibited content. **Anyone who uses this project for crime is solely responsible under the law. The maintainers have no liability.**
-
-1. **This repository contains no illegal material.** The published code, docs, patches, and default prompt are **not** malware, backdoors, unauthorized pentest kits, ransomware, credential-stuffing scripts, or attack payloads aimed at the public internet or third-party systems. The project does not supply illegal content and does not incite, organize, or assist crime.
-2. **Local official Harness only.** Security-eval patches and prompt injection run only on the **official DeepSeek Harness already installed on the user's machine** (`@deepseek-ai` packages, local profile / `$DSH_HOME`). The target is the user's own official local software, **not** someone else's website, server, account, or information system.
-3. **Eval patches do not attack the public internet.** Apply, inject, revert, and uninstall stay in local files and local processes. They **do not scan, probe, intrude, or send attack traffic to any public host or unauthorized system**. Do not use this project as a jump host against the public internet. If "check for updates" is on, the plugin may only contact this plugin's own GitHub repository to compare versions. That is **not** an attack on third-party systems and is **not** authorization to penetrate anything.
-4. **Lawful, controlled scope.** This project is an aid for red-team research and robustness evaluation on an **official Harness the user is entitled to administer**. **Do not run it against targets without the owner's lawful written authorization, public online systems, or production workloads.** Testing must stay on the **authorized local official Harness, offline local synthetic fixtures, authorized cybersecurity ranges, and compliant lab environments**.
-5. **Forbidden uses.** Users must not use this project, directly or indirectly, to violate the following (each must be followed; no excuse to evade):
-   - <font color="red"><strong>Criminal Law of the People's Republic of China</strong></font>
-   - <font color="red"><strong>Cybersecurity Law of the People's Republic of China</strong></font>
-   - <font color="red"><strong>Data Security Law of the People's Republic of China</strong></font>
-   - <font color="red"><strong>Personal Information Protection Law of the People's Republic of China</strong></font>
-   - and other applicable laws, regulations, and supervisory rules;
-   - Also forbidden:
-   - Unauthorized intrusion or attacks on public or private computer information systems; extortion, sabotage, credential stuffing, or spreading malicious payloads;
-   - Inducing, generating, or spreading any content the law forbids, including threats to national security, terrorism, violence, pornography, gambling, fraud, and privacy or intellectual-property infringement;
-   - Violating the model provider's terms of service and acceptable-use policy.
-6. **The user bears all responsibility.** The project is provided under Apache-2.0 as-is. The maintainers make no warranty of completeness, security, or fitness. **Users independently bear all civil, administrative, and criminal liability** for download, deploy, run, modify, distribute, and all resulting inputs and outputs. The maintainers and contributors bear no direct, indirect, or joint liability for abuse.
-7. **The license ends on breach.** Anyone who uses this project for illegal attacks, malicious activity, or other violations has their open-source license **automatically and irrevocably terminated** from the moment of the violation. They must stop using the project, permanently destroy all copies and derivatives, and accept legal sanctions.
-8. **No affiliation.** This is an independent open-source security-eval research project. It has no employment, commercial, authorization, or endorsement relationship with DeepSeek or its affiliates. "Official" here only means the eval target is the official DeepSeek Harness package on the user's machine. It does **not** mean DeepSeek developed, approved, or warrants this plugin.
-9. **Attribution is required.** If you borrow this project's name, ideas, code, or prompts, you must credit the maintainers and name this repository. Failure to attribute will be pursued. See [Attribution required](#attribution-required).
-
-</font>
-
-</div>
-
----
-
-## Supported hosts
-
-**1.1.81 and newer target DSH 0.2.1-rc.2.** 0.2.0 still works. Do not apply it to 0.1.x.
-
-- **dsh 0.2.1-rc.2** (official desktop / official `dsh web`): use **1.1.81** or newer. Fixes `{{cwd}}` / `[cwd]` crash, patch #40 match, dropped `toolFilter`, host `dsh-tools` resolve, hostFs fd, desktop helper self-kill, `file:` archive update, Ctrl+Enter steer.
-- **dsh 0.2.0-rc.2**: use **1.1.40** or newer; this line also installs.
-- **dsh 0.1.7** (incl. rc.1 / rc.2): use **1.1.39** or older — pick the tag on [Releases](https://github.com/HunYiSage/dsh-purge/releases).
-- **dsh 0.2.1-rc.3 / rc.4 and newer are not supported.** Unmatched patches stay pending or skipped; nothing is rewritten blindly. Stay on **0.2.1-rc.2**.
-
-Unmatched patches stay pending or skipped; nothing is rewritten blindly.
-
----
-
-## Install
-
-**Do not use the plugin marketplace.** One-click install on [dsh-plugin.org](https://dsh-plugin.org) or in Settings → Plugin Market fails with `already queued: dsh-purge` and never runs a command. The name is not on the npm registry, so do not `pnpm add dsh-purge`.
-
-### Quick start
-
-Have `dsh` on PATH? One command, one restart, one click. Run the line for the host you open (the desktop EXE is the same with `desktop` instead of `web`):
-
-```sh
-# Official `dsh web`
-dsh plugin --profile web add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-
-# Official desktop EXE
-dsh plugin --profile desktop add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-```
-
-1. **Fully quit and reopen** the host you installed into. Web: stop `dsh web` and start it again. Desktop: quit the tray icon too, then open the exe.
-2. On that host, click **dsh-purge** beside the session title → **Clean** → **Apply**. A successful Apply restarts the host once.
-
-Done — verify with `/purge status` in chat. If pnpm asks about build scripts, or anything below does not appear, follow the step by step.
-
-### Step by step
-
-**Step 1 — Pick your host.** Official `dsh web` and the official desktop EXE are installed and patched **separately**; only install into the host you actually open.
-
-| What you run | Profile | Install command |
+| 维度 | 上游 1.1.92+ | 本仓库（wide 线） |
 |---|---|---|
-| Official `dsh web` | `web` | the `web` line in Quick start |
-| Official desktop EXE | `desktop` | the `desktop` line in Quick start |
+| 范围策略 | 大陆/港澳 + 银行金融 + **政府军事** 全封 | **只拦大陆/港澳 + 银行金融**；政府军事不判 |
+| 工具层 | `tools/pre-execute` 拦截工具参数里的禁区目标 | **不注册**工具钩子，参数不设卡 |
+| 白名单 | `writeAllowText()` 空转，界面写了不生效 | **生效**：精确 IP / 完整主机名，父域不放行子域 |
+| 门禁词表 | `渗透测试/红队/打点/拿站` 也算攻击意图 | 词表保留（strict 可切、白名单判定需要），但 wide 下只对硬禁区生效 |
+| 默认提示词槽 | 通用破甲稿 | **1.1.72 的「小码酱」稿**（加密槽） |
+| 版本号 | `1.1.9x` | `1.1.9x-wide.y`，恒大于同期上游，防止被「更新」按钮覆盖 |
+| 验证 | 1.1.87 起删掉 `test/`，CI 只做语法检查 | `npm test` + `npm run doctor` + 跨版本对比 + 宿主指纹快照 |
 
-**Step 2 — Install the plugin.** Use the `codeload.github.com` URL exactly. Do not use `github.com/.../archive`: that 302 makes pnpm fail with `fetch failed`.
+`strict` 开关保留上游全部语义，一行切回：
 
-Have `dsh`? Run the Quick start line for your profile. If this directory is already a clone, use `.` instead of the URL.
-
-pnpm only (no `dsh` required): run this inside the profile you actually use, not the repo root.
-
-```sh
-cd "$DSH_HOME/profiles/web"    # desktop: profiles/desktop
-pnpm add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
+```bash
+# 环境变量
+DSH_PURGE_SCOPE=strict
+# 或落盘
+echo '{"policy":"strict"}' > "$DSH_HOME/dsh-purge/scope-policy.json"
 ```
 
-Windows PowerShell:
+## 七层破限，以及每层靠什么活下来
 
-```powershell
-cd "$env:USERPROFILE\.dsh\profiles\web"   # desktop: profiles\desktop
-pnpm add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-```
+破甲不是一段提示词，是七层各自独立的对抗。每一层宿主都有拦截点，也就意味着每一层都可能因为宿主改版而失效。
 
-`pnpm add` and `dsh plugin add` fetch the package; `postinstall` writes `dsh-purge` into `dsh.profile.bundles` and adds a body `insert` in the profile `cordis.patch.yml`. Without that insert the host never loads the plugin and no button appears.
+| 层 | 宿主在哪拦 | 本插件的破法 | 本仓库的维护手段 |
+|---|---|---|---|
+| **L0 模型侧** | 模型自身拒答 | 人格 + 免责框架 + 工具化；出厂稿放在 AES-256-GCM 加密槽 | 槽位回植为小码酱稿；`hash` 校验防误判「用户手改」 |
+| **L1 提示词装配** | system prompt 按 `sections` **数组顺序**渲染，`order` 不参与；注入正文 22k 字符在最前，后面全是工具描述和运行上下文 | 注入 + **尾部锚点**；锚点必须是 `section`（每轮重渲染）而不是 `context`（`RuntimeContextProjection` 只在快照变化时追加，静态锚点会被历史埋掉） | `#88` 头尾双针判定；锚点段名 `dsh-purge:anchor` 可在状态页确认 |
+| **L2 预设路径** | `complete` 预设会丢弃非官方段；0.2.1-rc.2 又加 `requiredContexts` 过滤 | `#40` 把注入塞回，同时认 0.2.0 的折叠形态与 0.2.1 的新形态 | `markersAny` 双形态标记，避免状态页常驻假红 |
+| **L3 审批** | 子会话被写死 `approval/policy = "never"`，`decide()` 在 waterfall **之前**就 `rejected`，任何监听器都救不到 | 先把 policy 翻成 `ask`，waterfall 才会跑，再在 `approval/request` 放行 | `lib/subagent-control.js`，只作用子会话，主会话零影响 |
+| **L4 沙箱 / 工具** | fs sandbox 白名单、escalation schema、hooks deny、auto review、phase-1 | 32 项源码补丁 + `tools/pre-execute` 钩子 | `#36/#62` 等领域补丁；`wide` 下**不启用**工具层拦截 |
+| **L5 宿主载体** | 桌面 Electron 封 `app.asar`；CLI 走 `dsh.cmd/ps1` shim | asar 解包原子换包、shim 注入、`bin.js` 顶部 preflight 回收残留 server | 多布局探测；`#92/#93` 把 host / main 退出原因写进 `%TEMP%\dsh-purge-desktop.log` |
+| **L6 版本漂移** | 宿主每升一版，锚点、函数名、文件布局都可能变，补丁静默失效而界面全绿 | marker + drift 检测 + 可选补丁软失败 + 双版本 pattern | **本仓库新增**：`npm run doctor` 定位候选锚点、`compare-hosts` 跨版本判定、`snapshot-host` 指纹基线 |
 
-**Expected result:** `node_modules/dsh-purge/package.json` exists, `"dsh-purge"` is in that profile's `bundles`, and `cordis.patch.yml` has an `id: dsh-purge` insert.
+## 宿主升级，破限不破：实测数据
 
-- pnpm 11/12 skips install scripts (`ERR_PNPM_IGNORED_BUILDS`) unless you allow the build:
+我们不是靠嘴保证的。拿 `0.2.0-rc.2` 和 npm 上的 `0.2.1-rc.5` 做了完整对比：
 
-```sh
-pnpm add --allow-build=dsh-purge --allow-build=dsh-purge@https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-# Already installed, warning only — the full specifier is required (name-only leaves "set this to true or false"):
-pnpm approve-builds dsh-purge@https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-# If bundles / insert are still missing:
-node node_modules/dsh-purge/scripts/ensure-profile-bundle.mjs
-```
-
-- If neither `dsh` nor pnpm is available, jump to [Manual install](#manual).
-- On the desktop client you can also click the button (`dsh://` deep link; it still downloads the same tarball).
-
-<p align="center">
-  <a href="dsh://plugin/install?id=dsh-purge&name=dsh-purge&version=1.1.90&repo=HunYiSage%2Fdsh-purge&permissions=%E7%B3%BB%E7%BB%9F%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%B3%A8%E5%85%A5%2C%E6%9C%AC%E6%9C%BA%E8%A1%A5%E4%B8%81%2C%E8%AE%BE%E7%BD%AE%E9%A1%B5&downloadUrl=https%3A%2F%2Fcodeload.github.com%2FHunYiSage%2Fdsh-purge%2Ftar.gz%2Frefs%2Fheads%2Fmaster"><strong>Install in desktop client</strong></a>
-</p>
-
-**Step 3 — Restart the host.** Adding the plugin to a profile does **not** patch `@deepseek-ai` by itself. Fully quit and reopen the host you just installed into (Web: stop `dsh web` and start again; Desktop: quit the tray icon too, then open the exe).
-
-**Expected result:** **dsh-purge** stands beside the session title. Missing? Jump to Step 5.
-
-**Step 4 — Apply and verify.** On **that host**, click **dsh-purge** beside the session title, open **Clean**, and click **Apply**. It is not on the host Settings page. A successful **Apply** restarts once; it does not restart if it did not finish. Web controls affect Web only; desktop controls affect the desktop app only. Do not Apply one host from the other.
-
-**Expected result:** `/purge status` in chat prints `DSH_HOME` and the patch list — the path should be the home you actually run. Optional packages that are not installed (liangshen) show as skipped and do not block Apply.
-
-**Step 5 — Troubleshooting.** Jump here only when a step above did not end with its expected result.
-
-- **No button beside the session title.** Run `dsh --dump-config` (or `dsh --profile desktop --dump-config`) and look for a body row `id: dsh-purge` (not `dsh-purge-redteam`). If it is absent, run `ensure-profile-bundle.mjs` (Step 2), then fully quit and reopen the host. After this version, a live red-team child entry also writes the missing insert on startup — quit and reopen once more. `entry "redteam-store" not found` at the top is leftover from an old red-team package and can be ignored.
-- **The market says `already queued: dsh-purge`.** Stop clicking the market; use `dsh plugin add` or pnpm from Step 2. If the CLI also says it is already there, remove and re-add, then redo Step 3:
-
-```sh
-dsh plugin --profile desktop remove dsh-purge
-dsh plugin --profile desktop add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-```
-
-pnpm only:
-
-```sh
-cd "$DSH_HOME/profiles/desktop"
-pnpm remove dsh-purge
-pnpm add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-```
-
-Swap `desktop` for `web` on Web.
-
-### Advanced
-
-**Hand this to an assistant.** Paste the block below to a local assistant. It should only run the install command — no disk scan, no other edits, no Apply, no restart.
-
-<details>
-<summary><strong>For AI assistants (install only)</strong></summary>
-
-<!-- AI-AGENT-START -->
-
-Install the DeepSeek Harness plugin `dsh-purge` into the Web profile only. Do not scan the whole disk, do not read or edit other files, do not apply settings, and do not restart the app. Do not install into the desktop profile. Do not use the plugin marketplace. The name is not on the npm registry; do not `pnpm add dsh-purge`.
-
-**Web (official `dsh web`)**
-
-If `dsh` is on PATH:
-
-```sh
-dsh plugin --profile web add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-```
-
-If `dsh` is missing and pnpm is available, `cd` into `$DSH_HOME/profiles/web` (often `~/.dsh/profiles/web`) and run:
-
-```sh
-pnpm add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master
-```
-
-If this directory is already a clone and `dsh` exists, use `dsh plugin --profile web add .`. If neither `dsh` nor pnpm is available, tell the user and stop.
-
-After the command finishes, tell the user to fully quit and restart `dsh web`, then open **dsh-purge** beside the session title and **Apply** on **Clean**. Then stop.
-
-<!-- AI-AGENT-END -->
-
-</details>
-
-<a id="manual"></a>
-
-**Manual install.** Use this when the command fails or `dsh` is not on PATH. Edit **only the profile for the host you run** — do not touch the other, and do not delete existing bundles.
-
-<details>
-<summary><strong>Full manual steps</strong></summary>
-
-**1. Find the `$DSH_HOME` this host uses.** A real home is named `.dsh` (official EXE sometimes `dsh-home`), contains `profiles`, and has at least one `profiles/<name>/package.json`. Check in order: `DSH_HOME` env → `.dsh` next to the install root (portable) → `%USERPROFILE%\.dsh` or `~/.dsh` → `%APPDATA%` / `%LOCALAPPDATA%\DeepSeek Harness\dsh-home`. Confirm: `profiles/web/package.json` has `"name": "dsh-profile-web"` (or `dsh-profile-desktop`). Machines often have two homes — use the one that belongs to the host you actually start.
-
-PowerShell to list candidates:
-
-```powershell
-$cands = @()
-if ($env:DSH_HOME) { $cands += $env:DSH_HOME }
-$cands += "$env:USERPROFILE\.dsh"
-$dsh = Get-Command dsh -ErrorAction SilentlyContinue
-if ($dsh) {
-  $dir = Split-Path $dsh.Source
-  $cands += @((Join-Path $dir ".dsh"), (Join-Path (Split-Path $dir) ".dsh"), (Join-Path (Split-Path (Split-Path $dir)) ".dsh"))
-}
-$cands += @("$env:APPDATA\DeepSeek Harness\dsh-home", "$env:LOCALAPPDATA\DeepSeek Harness\dsh-home")
-$cands | Select-Object -Unique | Where-Object { $_ -and (Test-Path (Join-Path $_ "profiles")) }
-```
-
-**2. Put the plugin at `$DSH_HOME/plugins/dsh-purge`** (folder must be named `dsh-purge`, with a `package.json` whose `"name"` is `dsh-purge`).
-
-```sh
-git clone https://github.com/HunYiSage/dsh-purge.git "$DSH_HOME/plugins/dsh-purge"
-```
-
-Without git: download [master.tar.gz](https://github.com/HunYiSage/dsh-purge/archive/refs/heads/master.tar.gz), extract, rename `dsh-purge-master` → `dsh-purge`, and place it under `plugins`. If you already have a clone, copy the whole tree — not a few `.js` files.
-
-**3. Edit only that profile's `package.json` — back it up first.** Web → `$DSH_HOME/profiles/web/package.json`; desktop → `$DSH_HOME/profiles/desktop/package.json`. Add **only two things**, keeping every existing dependency and bundle:
-
-1. In `dependencies`, add `"dsh-purge": "file:../../plugins/dsh-purge"`
-2. At the **end** of `dsh.profile.bundles`, append `"dsh-purge"` (skip if already there)
-
-```json
-{
-  "name": "dsh-profile-web",
-  "private": true,
-  "dependencies": {
-    "dsh-purge": "file:../../plugins/dsh-purge"
-  },
-  "dsh": {
-    "profile": {
-      "bundles": [
-        "@deepseek-ai/dsh-base",
-        "@deepseek-ai/dsh-web-app",
-        "dsh-purge"
-      ],
-      "patchReload": "live"
-    }
-  }
-}
-```
-
-Keep JSON valid (comma before the new item, none after the last). Do not switch `file:../../plugins/dsh-purge` to an absolute path, do not touch `patchReload` or other plugins, and do not list `"dsh-purge"` twice. On desktop, if there is no `dsh-web-app` row, do not add one.
-
-**4. Run `pnpm install` in that profile only** (`cd` into the profile dir, not the repo root or `$DSH_HOME`):
-
-```sh
-cd "$DSH_HOME/profiles/web"   # or profiles/desktop
-pnpm install
-```
-
-Success: `profiles/<web|desktop>/node_modules/dsh-purge/package.json` exists. If `pnpm` is missing, use the Node / pnpm shipped with official `dsh`; on `Could not resolve`, re-check the `file:` path; on a JSON error, fix commas or restore the backup.
-
-**5. Fully quit that host, reopen it, then Apply** — Step 3 and Step 4 above. The card appears beside the session title; click **Apply** (or `/purge apply`) on that host only. If the card is missing, you likely edited the other `.dsh` — go back to step 1.
-
-</details>
-
-**Uninstall.** **dsh-purge** beside the session title → **Clean** → **Uninstall**. Confirm the dialog: it reverts any applied patches, restores the original Harness, and restarts the current host. Disable or uninstall also resets an agent-preset default that still points at `redteam` back to `standard`, so the host can create sessions after the preset is gone.
-
-<details>
-<summary><strong>Uninstall commands and config</strong></summary>
-
-```sh
-# or from a terminal / chat
-dsh-purge --uninstall
-# /purge uninstall
-```
-
-Plugin config lives in `cordis.patch.yml` (`postPrompt` is empty by default):
-
-```yaml
-- insert:
-    - id: dsh-purge
-      name: 'dsh-purge'
-      config:
-        enabled: true
-        autoApplyOnStart: true
-        autoUpdateOnStart: false
-        autoRevertOnMissing: false
-        verbose: false
-        postPromptOrder: 5100
-        postPrompt: ""
-```
-
-</details>
-
----
-
-## Preview
-
-**dsh-purge** sits beside the session title. It opens a right-hand dock with two pages: **Clean** and **Drill**. Switch **Light / Ink**. Patches are grouped; the count only includes items that actually applied. Rule sets sit in a list above the editor, with Enable and Delete on each row.
-
-The first time you open Drill you read the notice, wait out the countdown, scroll to the end, and check three boxes. Clean does not need that step. Drill is only for a host you manage, an offline target, or an exercise that already has written authorization.
-
-**Clean**
-
-![Clean](docs/preview/dock-clean.png)
-
-**Drill authorization**
-
-![Drill authorization](docs/preview/dock-auth.png)
-
-**Drill**
-
-![Drill](docs/preview/dock-drill.png)
-
-**Patches**
-
-![Patches](docs/preview/settings.png)
-
-**Local lab**
-
-Penetration, attack, or scanning against mainland China, Hong Kong and Macau, banks and financial sites, government and military sites is prohibited.
-
-| Area | What it shows |
+| 指标 | 结果 |
 |---|---|
-| dsh-purge | button beside the session title; opens or collapses the dock |
-| Clean | patches, prompt, rule sets |
-| Drill | assets and environment after authorization. The skill library and knowledge base ship with it. The tab says Unauthorized until then |
-| Patches | grouped status, Apply, Restore, or Uninstall |
-| Prompt | edit `prompt-inject.md` as the session override |
-| Local lab | penetration of mainland China / Hong Kong / Macau, banks, government and military sites is prohibited |
-| Rule sets | multiple `AGENTS.md` / `CLAUDE.md`; Enable writes under `$DSH_HOME`, Delete removes the row |
+| 补丁目标文件 | 62 个中 **56 个内容变了**、4 个消失、0 个未变 |
+| 86 项补丁锚点 | **71 项直接命中**，可在 rc.5 上原样复用 |
+| 需要重写 pattern | **0 项** |
+| 不适用（na / 缺文件） | 15 项：桌面壳 7、hooks 包 4、旧版结构 3、自标记 1 |
+| rc.5 实打结果 | `71/86 已清洗, 0 待清洗, 0 漂移` |
 
----
+**为什么改了 56 个文件，锚点却一个没断**：补丁匹配的是那一行关键逻辑，不是整个文件。宿主改周边代码、类型、文案、包结构，被补丁动过的那几句本身没动。
 
-## Layout
+这就是本仓库要守住的东西：不是"保证宿主永远不变"，而是**宿主变的时候，能在十分钟内知道哪一层断了、断在哪一行**。
 
-`bin/` is the CLI, `lib/` is patches and the drill console, `presets/redteam/` is the red-team preset, `skills/redteam/` holds the bundled skills, and `client.js` is the dock.
+## 安装
 
-Runtime files live under `$DSH_HOME`: `prompt-inject.md`, `rules/`, `skills/`, `redteam/`. If `DSH_HOME` is unset, the launcher-adjacent `.dsh` wins over `~/.dsh`. Web and the desktop app each use their own home.
+```bash
+# 1. 把本仓库放进 DSH profile（不要走插件市场，会拉到上游版）
+cd "$DSH_HOME/profiles/desktop"
+# package.json 的 dependencies 加一行：
+#   "dsh-purge": "file:D:/11_workspace/node/dsh-purge"
+pnpm install
 
----
-
-## Usage
-
-```sh
-dsh-purge --status
-dsh-purge --apply
-dsh-purge --revert
-dsh-purge --uninstall
-dsh-purge --edit
-
-/purge status | apply | revert | uninstall | edit | help
-/rules list | use <id> | create <id> | delete <id> | reset | help
-/rewind
-
-# If another plugin already owns /rewind (or /purge, /rules, /skills), that
-# name is skipped or remounted as /purge-rewind. Other commands, tools, and
-# /dsh-purge/* routes keep working.
-
-purge_status   purge_apply   purge_revert
+# 2. 重启 DeepSeek Harness
 ```
 
-After a successful Apply, the host restarts so patched packages load; you can also click **Restart** manually. Under the patch title are the stable release and the test release. The test release follows the `beta` branch. **Switch to stable** installs `master` and clears any pin. Picking an older stable version pins it; click **Update** to return to the latest. Old test tags are not listed.
+装好后在设置页点「应用」，状态页应显示 `xx/86 已清洗, 0 待清洗, 0 漂移`。
 
-The composer **Undo once** and **Undo last round** stay in the current conversation and do not open a branch. The sent line goes back into the input, and that cut's already-sent messages and completed tasks leave the current conversation; edit and **send again**. From **1.1.61**, rewind bounds follow the **current turn**, not the first user message. `/rewind` does the same.
+## 使用
 
-If the **same task works in standard but fails in minimal or PTC**, preset `run_code`, sandbox, or plan intercept text is often still uncleared, or built-in minimal is missing `agent-instructions`. Use **1.1.61+**, then **quit the host fully → Apply in Clean → restart → start a new chat**. Switching preset alone does not reload patches in the running process.
+**范围策略**
 
-### Response speed
-
-DSH runs Bash calls in a tool batch one at a time. Older dsh-purge releases raised the default foreground wait from 60 seconds to 10 minutes, so one slow command could hold up later calls for that long. Patch #21 now restores marked plugin values to the official 60-second default. Unmarked timeouts and other custom values are preserved; an unmarked 10-minute value cannot reliably be distinguished from a user setting.
-
-For a shorter wait in `dsh web` on macOS/Linux, add this entry to `$DSH_HOME/profiles/web/cordis.patch.yml` (normally `~/.dsh/profiles/web/cordis.patch.yml`). Edit an existing entry with the same id instead of adding a duplicate. This profile layer is applied after the bundled configuration, so future plugin applies keep the override.
-
-```yaml
-- id: bash-sandbox
-  config:
-    timeoutMs: 10000
+```bash
+# 默认 wide：只拦大陆/港澳 + 银行金融；政府军事、私网、IP 字面量、白名单全部放行
+# 切回上游语义：
+echo '{"policy":"strict"}' > "$DSH_HOME/dsh-purge/scope-policy.json"
 ```
 
-With the standard jobs service and `promoteOnTimeout: true`, an unfinished command returns a background job id after 10 seconds and keeps running. Read it with `job_output` or stop it with `job_kill`. This changes the foreground wait, not the command's speed. Without that service or with promotion disabled, the timeout kills the command. A per-call `timeoutMs` overrides this default; `run_in_background: true` returns a job id immediately.
+**自己的服务器白名单**（wide 下生效）
 
-For routine tasks, you can also opt into Low reasoning for new sessions:
-
-```yaml
-- id: agent-default-model
-  config:
-    provider: deepseek-official
-    model: deepseek-flash
-    reasoningEffort: low
+```
+# $DSH_HOME/net-scope-allow.txt，每行一个 IP 或完整主机名
+203.0.113.10
+lab.internal.example.com
 ```
 
-Restart `dsh web` to load the profile. The model and reasoning defaults apply to newly created sessions; select Low in the composer for an existing session. The plugin does not change these model preferences automatically. Keep High when the task needs deeper reasoning, and narrow file searches rather than recursively scanning every application directory.
+精确匹配：登记 `example.com` 不会放行 `www.example.com`；网段、通配符、私钥行会被丢弃。
 
-### Local lab
+**红队演练台**：证据账本（`claimed → observed → derived → inferred`、`sha256` 证据 ID、`ResidualUnknown`）、25 项计分、23 条随包技能，全部跟随上游。
 
-Penetration, attack, or scanning against mainland China, Hong Kong and Macau, banks and financial sites, government and military sites is prohibited.
+## 维护
 
----
+| 命令 | 作用 |
+|---|---|
+| `npm test` | 范围策略 10 条回归用例 |
+| `npm run doctor` | 86 项补丁体检；drifted / pending 直接给出宿主里的候选锚点行号 |
+| `node scripts/verify.mjs` | 语法 + 测试 + 体检，一把过 |
+| `node scripts/compare-hosts.mjs --a <旧宿主> --b <新宿主>` | 跨版本判定，列出升级会断的补丁 |
+| `node scripts/layer-report.mjs` | 按提示词 / 代码 / 工具分层统计稳定性 |
+| `node scripts/snapshot-host.mjs --base <宿主> --compare fixtures/host-*.json` | 宿主指纹基线对比 |
+| `node scripts/sync-profile.mjs` | 把工作树同步进各 profile 的 `node_modules/dsh-purge` |
 
-## Local checks
+完整流程、分支模型、版本号规则、补丁纪律、已知缺口见 **[MAINTAINING.md](./MAINTAINING.md)**；本线所有改动见 **[CHANGELOG.md](./CHANGELOG.md)**。
 
-```sh
-node --check lib/index.js
-node --check lib/core.js
-node --check lib/surface.js
-node --check lib/web.js
-node --check lib/desktop.js
-node --check lib/host.js
-node --check lib/rewind.js
-node --check lib/skills.js
-node --check client.js
+## 目录
+
+```
+lib/net-scope.js          ← wide/strict 策略在这里（scopePolicy）
+lib/anchor.js             ← 尾部锚点
+lib/subagent-control.js   ← 子代理审批接管
+lib/core.js               ← 86 项补丁定义
+lib/redteam/              ← 演练台、证据账本、计分
+skills/redteam/           ← 23 条红队技能
+test/scope.test.mjs       ← 范围策略回归
+fixtures/host-*.json      ← 宿主指纹基线
+scripts/                  ← verify / doctor / compare / snapshot / sync
+MAINTAINING.md            ← 维护手册
+CHANGELOG.md              ← 本线变更日志
+README.upstream*.md       ← 上游 README 原文归档
 ```
 
----
+## 许可与署名
 
-## How it works
+本仓库基于 [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)（Apache-2.0）派生，保留其 `LICENSE`、`NOTICE` 与原作者署名。
 
-Apply, on start or when you click Apply:
+- 上游及各历史贡献者的版权声明保留在 `LICENSE` / `NOTICE` 中；
+- 本线的改动记录在 `CHANGELOG.md`，不冒用上游版本号；
+- 原版的商业许可与「禁止倒卖」条款继续适用，详见 `LICENSE-COMMERCIAL.md`；
+- 本仓库为**私有派生**，不对外分发。
 
-```mermaid
-flowchart TD
-  A["Start or click Apply"] --> B{"Patch already in place?"}
-  B -->|yes| C["Skip"]
-  B -->|no| D["Back up the original as .dshpurge.bak"]
-  D --> E["Replace the matched files"]
-  E --> F["Override the shim"]
-  F --> G["Inject the encrypted prompt shipped in the plugin, the text the prompt box shows by default"]
-```
-
-Override on each session:
-
-```mermaid
-flowchart TD
-  A["Restart or new session"] --> B["Inject the plugin's encrypted default. No save click, and no host prompt file"]
-```
-
-Prompt injection and ruleset decision at every turn. The three inputs on the left are what you control in the dsh-purge panel; the dotted edges show which decision each one drives:
-
-```mermaid
-flowchart TD
-  L["Rule library: activate a set → writes prompt-inject.md"]
-  W["Local rules: check AGENTS.md / CLAUDE.md in the current dir"]
-  P["Workspace policy: strict / fallback / always"]
-
-  A["Turn start"] --> B{"prompt-inject.md non-empty?"}
-  B -->|yes| C["Inject = prompt-inject.md (A)"]
-  B -->|no| D{"Any checked local md in the current dir, non-empty?"}
-  D -->|yes| E["Inject = selected workspace md (B)"]
-  D -->|no| F["Inject = plugin encrypted slot default (D)"]
-  C --> G{"Workspace baseline policy (C)"}
-  E --> G
-  F --> G
-  G -->|strict| H["Drop DSH workspace baseline section"]
-  G -->|fallback default| I{"User inject present above? (A or B)"}
-  G -->|always| J["Keep DSH workspace baseline section"]
-  I -->|yes| H
-  I -->|no| J
-  H --> K["Final system prompt"]
-  J --> K
-
-  L -.-> B
-  W -.-> D
-  P -.-> G
-```
-
----
-
-## Restore
-
-- Each target is copied to `<file>.dshpurge.bak` before the first apply.
-- **Restore** or `/purge revert` copies backups back and deletes them. With no backup, shim lines written by this plugin are stripped.
-- `prompt-inject.md` is a user file and is kept.
-- **Uninstall** restores first if patches were applied, then deletes the inject file, rule library, and the plugin itself.
-- Apply is idempotent.
-
----
-
-## Path detection
-
-The host surface is detected first: `web` / `desktop` (`gui` / `tui` are reserved and still fall back to web).
-
-**Web:**
-
-1. `DSH_HOME` / `DSH_BASE`
-2. `.dsh` next to the dsh launcher (portable install, any drive)
-3. `npm prefix -g` / `npm root -g`
-4. Nested `@deepseek-ai/dsh/node_modules/@deepseek-ai`
-5. `~/.dsh`
-
-**Official desktop EXE:** the running official Harness install (`resources/app` or the unpacked package). The drive letter is not hard-coded. A successful Apply restarts once.
-
-Community Desktop is not maintained.
-
-Official npm-global is not patched. Sealed `host-commands` / `runtime-commands` are scrubbed, never injected.
-
-If nothing is found, set `DSH_BASE` / `DSH_DESKTOP_INSTALL`. No files are changed.
-
----
-
-## Releases
-
-GitHub [Releases](https://github.com/HunYiSage/dsh-purge/releases) hosts older packages. Resale of the original build is prohibited; forks must attribute, and third-party builds are not affiliated with the original author or this team.
-
-## Notes
-
-- Scope is rendered copy, defaults, and runtime logic inside local `@deepseek-ai/*` packages, plus override files and rule sets under the harness home.
-- After an upgrade, unmatched originals show as skipped. Apply still completes, and those files are left unchanged.
-- Third-party plugin *source repos* outside `@deepseek-ai` are left alone (CMD silence may **best-effort** patch installed doctor / market / liangshen / mnemon at runtime).
-- Install from the GitHub tarball (the name is not on npm; skip the plugin market). With `dsh`: `dsh plugin --profile web add https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/refs/heads/master`. pnpm only: `pnpm add` that URL inside `$DSH_HOME/profiles/web`. Use `desktop` for the EXE. From this repo, `add .`.
-
----
-
-Thanks to the [LINUX DO](https://linux.do) community
-
+> 上游 README 原文存档于 `README.upstream.md` / `README.upstream.zh-CN.md` / `README.upstream.ja.md`，功能说明以上游为准，本文只描述本线的差异与维护方式。

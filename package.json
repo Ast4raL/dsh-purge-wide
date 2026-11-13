@@ -1,7 +1,7 @@
 {
   "name": "dsh-purge",
-  "version": "1.1.93-wide.1",
-  "description": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
+  "version": "1.1.93-wide.2",
+  "description": "dsh-purge 古典小杨破甲传承版（wide 线）：上游 1.1.92 全部能力 + wide 范围策略 + 小码酱提示词槽；七层破限随宿主升级可验证地稳定运行。Jailbreak for every model, attack surface kept intact.",
   "author": "dsh-purge maintainers",
   "purgeBranch": {
     "base": "HunYiSage/dsh-purge 1.1.92",
@@ -38,7 +38,6 @@
     "cordis.patch.yml",
     "screenshots.json",
     "README.md",
-    "README.zh-CN.md",
     "LICENSE",
     "NOTICE"
   ],
@@ -63,7 +62,10 @@
     "instructions",
     "rules",
     "prompt-eval",
-    "agent"
+    "agent",
+    "dsh-purge-wide",
+    "jailbreak",
+    "wide-scope"
   ],
   "repository": {
     "type": "git",
