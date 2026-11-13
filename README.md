@@ -4,7 +4,7 @@
 
 > 上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)
 > 本仓库：`Ast4raL/dsh-purge-wide`（private）
-> 当前基线：上游 **1.1.92** → 本线 **1.1.93-wide.1**
+> 当前基线：上游 **1.1.92** → 本线 **1.1.93-wide.2**
 
 ---
 
